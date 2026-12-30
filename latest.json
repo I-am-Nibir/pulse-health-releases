@@ -1,15 +1,23 @@
 {
-  "version": "1.1.1",
-  "versionCode": 8,
-  "notes": "GPS on and off detection with a turn on location shortcut, honest indoor speed hints, and Track functions moved above the map.",
+  "version": "1.1.2",
+  "versionCode": 9,
+  "notes": "New look, new features and bug fixes. Pulse has a new logo and name, a sliding message pill with update priority, organised settings and a cleaner Track page.",
   "changes": [
-    "Location off is now detected with a clear banner and a button opening the phone location settings",
-    "GPS accuracy and waiting for signal hints while tracking, slow walking speed registers better",
-    "Track page functions from speed to heatmap now sit above the map"
+    "New look: New Pulse logo and the app is now simply called Pulse",
+    "New look: Track stats now sit in one clean box, with Arrival, Photo pin and Heatmap in one row",
+    "New look: Settings are organised into categories, each opening its own clean page",
+    "New features: Slide the pill left or right to move between messages, with dots showing where you are",
+    "New features: Each message opens its own action when expanded, like what is new and Install for updates",
+    "New features: Update messages now come first with highest priority, stay until installed, and a small dot reminds you while you view other messages",
+    "New features: Ending a track returns the circle and pill to your normal activity and messages",
+    "Bug fixes: Download progress in the pill now matches Settings and reaches 100 percent correctly",
+    "Bug fixes: Phone resting on a desk no longer adds false distance or impossible max speed",
+    "Bug fixes: Goal prediction time stays steady instead of changing every second"
   ],
   "android": {
-    "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.1.1/pulse-health-v1.1.1.apk",
-    "sha256": "26e681e6f6347e96ba92bd70d1f3d4a5590c871e8825e5861fef2012dc73e847",
-    "versionCode": 8
+    "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.1.2/pulse-health-v1.1.2.apk",
+    "sha256": "a3b25a4facae59d4011c1d315fa327f80b64d10a42ee34255f0b09024e288273",
+    "versionCode": 9,
+    "sizeBytes": 32793899
   }
 }
