@@ -1,1 +1,16 @@
-{"version": "1.2.0", "versionCode": 17, "notes": "Calmer map, notification controls and install fixes.", "changes": ["New features: calmer map, notification controls, water goal", "Bug fixes: update install, circle text sizes"], "android": {"url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.0/pulse-health-v1.2.0.apk", "sha256": "39ce8465de6cba26115c6262870ae786f05007671b971c84f3afeb872f9ec374", "sizeBytes": 68332424, "versionCode": 17}}
+{
+  "version": "1.2.3",
+  "versionCode": 20,
+  "notes": "Google backup, GPS signal and smoother speed.",
+  "changes": [
+    "New features: Google Drive backup and restore",
+    "New features: GPS signal status on Track",
+    "Bug fixes: smoother speed and health data reading"
+  ],
+  "android": {
+    "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.3/pulse-health-v1.2.3.apk",
+    "sha256": "35942c076974406c26b8e30b9b5a72b1085a0612a47c28d5b1fab75362c969e3",
+    "sizeBytes": 71977700,
+    "versionCode": 20
+  }
+}
