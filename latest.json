@@ -1,16 +1,16 @@
 {
-  "version": "1.2.3",
-  "versionCode": 20,
-  "notes": "Google backup, GPS signal and smoother speed.",
+  "version": "1.2.4",
+  "versionCode": 21,
+  "notes": "Health data reading is more reliable on more phones.",
   "changes": [
-    "New features: Google Drive backup and restore",
-    "New features: GPS signal status on Track",
-    "Bug fixes: smoother speed and health data reading"
+    "Bug fixes: health data reading no longer blocks the app",
+    "Bug fixes: partial Health Connect results now fall back safely",
+    "Improvements: clearer health data diagnostics"
   ],
   "android": {
-    "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.3/pulse-health-v1.2.3.apk",
-    "sha256": "35942c076974406c26b8e30b9b5a72b1085a0612a47c28d5b1fab75362c969e3",
-    "sizeBytes": 71977700,
-    "versionCode": 20
+    "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.4/pulse-health-v1.2.4.apk",
+    "sha256": "6a21982d0e90f9846bf1c3cd69f3fa9eabaf415344535466145d22350b84112e",
+    "sizeBytes": 72030948,
+    "versionCode": 21
   }
 }
