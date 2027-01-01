@@ -1,68 +1,38 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pulse</title>
-<meta name="description" content="Pulse is a calm health and activity app for Android.">
-<link rel="icon" href="assets/logo.png">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse</title><meta name="description" content="Pulse is a calm health and activity app for Android."><link rel="icon" href="assets/logo.png">
 <style>
-:root{--ink:#10231b;--muted:#5b6f66;--mint:#e7f7ef;--accent:#079b62;--card:#ffffff}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#f4fbf7,#e9f7ef)}
-.wrap{max-width:1080px;margin:auto;padding:28px 20px 56px}
-nav{display:flex;justify-content:space-between;align-items:center}
-.brand{display:flex;gap:12px;align-items:center;font-weight:800;font-size:24px}.brand img{width:48px;height:48px;border-radius:14px}
-nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
-.hero{text-align:center;padding:64px 0 36px}.hero img{width:132px;height:132px;border-radius:34px;box-shadow:0 20px 50px #079b6233}
-h1{font-size:64px;margin:20px 0 8px;letter-spacing:-2px}.tag{font-size:22px;color:var(--muted);max-width:640px;margin:auto;line-height:1.5}
-.btn{display:inline-block;margin-top:28px;background:var(--accent);color:white;padding:16px 30px;border-radius:999px;text-decoration:none;font-weight:800;font-size:18px}
-.version{color:var(--muted);margin-top:14px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin:44px 0}
-.shots figure{margin:0;background:var(--card);border-radius:28px;padding:14px;box-shadow:0 12px 34px #10231b14}
-.shots img{width:100%;border-radius:20px;display:block}.shots figcaption{text-align:center;font-weight:700;padding:12px 0 4px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border-radius:24px;padding:24px;box-shadow:0 10px 28px #10231b10}.card h3{margin-top:0}.card p{color:var(--muted);line-height:1.6}
-.log{background:var(--card);border-radius:24px;padding:24px;margin-top:18px}.log li{margin:8px 0;color:var(--muted)}
-footer{text-align:center;color:var(--muted);padding:44px 0 8px}footer a{color:var(--accent);font-weight:700;text-decoration:none}
-@media(max-width:640px){h1{font-size:48px}.tag{font-size:19px}nav a{margin-left:10px}}
-</style>
-</head>
-<body>
-<div class="wrap">
+:root{--ink:#10231b;--muted:#5b6f66;--accent:#079b62;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#f4fbf7,#e9f7ef)}
+.wrap{max-width:1120px;margin:auto;padding:28px 20px 56px}nav{display:flex;justify-content:space-between;align-items:center}.brand{display:flex;gap:12px;align-items:center;font-weight:800;font-size:24px}.brand img{width:48px;height:48px;border-radius:14px}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+.hero{text-align:center;padding:58px 0 30px}.hero img{width:132px;height:132px;border-radius:34px;box-shadow:0 20px 50px #079b6233}h1{font-size:64px;margin:20px 0 8px;letter-spacing:-2px}.tag{font-size:22px;color:var(--muted);max-width:660px;margin:auto;line-height:1.5}.btn{display:inline-block;margin-top:28px;background:var(--accent);color:#fff;padding:16px 30px;border-radius:999px;text-decoration:none;font-weight:800;font-size:18px}.version{color:var(--muted);margin-top:14px}
+.heroShots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:820px;margin:42px auto 10px}.heroShots img,.feature img,.gallery img{width:100%;display:block;border-radius:28px}.heroShots figure,.feature figure,.gallery figure{margin:0}.heroShots figure{background:#fff;padding:12px;border-radius:34px;box-shadow:0 18px 44px #10231b18}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,380px);gap:54px;align-items:center;padding:58px 34px;margin:26px 0;background:#ffffffb8;border:1px solid #ffffff;border-radius:38px;box-shadow:0 14px 38px #10231b10}.feature.reverse{grid-template-columns:minmax(250px,380px) minmax(0,1fr)}.feature.reverse .copy{order:2}.feature.reverse figure{order:1}
+.feature figure{background:#fff;padding:12px;border-radius:36px;box-shadow:0 22px 54px #10231b1c}.eyebrow{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:13px;margin-bottom:16px}.feature h2{font-size:44px;line-height:1.08;margin:0 0 18px;letter-spacing:-1px}.feature p{color:var(--muted);font-size:19px;line-height:1.7;margin:0;max-width:560px}
+.feature.dark{background:#071a12;color:#f2fff7}.feature.dark p{color:#b9d8c8}.feature.dark .eyebrow{color:#35d99a}
+.sectionTitle{text-align:center;margin:70px 0 8px;font-size:42px;letter-spacing:-1px}.sectionText{text-align:center;color:var(--muted);font-size:18px;margin:0 auto 30px;max-width:680px;line-height:1.6}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}.gallery figure{background:#fff;border-radius:30px;padding:12px;box-shadow:0 12px 34px #10231b14}.gallery figcaption{text-align:center;font-weight:700;padding:12px 0 4px}
+.log{background:var(--card);border-radius:28px;padding:28px;margin-top:34px}.log li{margin:8px 0;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:44px 0 8px;line-height:1.8}footer a{color:var(--accent);font-weight:700;text-decoration:none}
+@media(max-width:760px){.feature,.feature.reverse{grid-template-columns:1fr;gap:30px;padding:34px 22px}.feature.reverse .copy{order:1}.feature.reverse figure{order:2}.feature figure{max-width:380px;width:100%;margin:auto}.feature h2{font-size:34px}.heroShots{gap:12px}.heroShots figure{padding:7px;border-radius:24px}h1{font-size:48px}.tag{font-size:19px}nav a{margin-left:10px}}
+</style></head><body><div class="wrap">
 <nav><div class="brand"><img src="assets/logo.png" alt="Pulse logo">Pulse</div><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></nav>
-<section class="hero">
-<img src="assets/logo.png" alt="Pulse logo">
-<h1>Pulse</h1>
-<p class="tag">Your steps, distance, calories and routes in one calm place.</p>
-<a class="btn" id="download" href="https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.3/pulse-health-v1.2.3.apk">Download for Android</a>
-<div class="version" id="version">Version 1.2.3</div>
-</section>
-<section class="shots" aria-label="Pulse app screens">
-<figure><img src="assets/screens/today.jpg" alt="Pulse Today screen"><figcaption>Today</figcaption></figure>
-<figure><img src="assets/screens/track.jpg" alt="Pulse Track screen"><figcaption>Track</figcaption></figure>
-<figure><img src="assets/screens/trends.jpg" alt="Pulse Trends screen"><figcaption>Trends</figcaption></figure>
-<figure><img src="assets/screens/goals.jpg" alt="Pulse Goals screen"><figcaption>Goals</figcaption></figure>
-<figure><img src="assets/screens/settings.jpg" alt="Pulse Settings screen"><figcaption>Settings</figcaption></figure>
-</section>
-<section class="grid">
-<div class="card"><h3>Health Connect</h3><p>Steps, distance and calories read directly on your phone, with a step sensor fallback when needed.</p></div>
-<div class="card"><h3>GPS tracking</h3><p>Walking, running, cycling and travel with live speed, a clear route map and photo pins.</p></div>
-<div class="card"><h3>Private backup</h3><p>Optional backup to your own Google Drive so your history survives a phone change.</p></div>
-<div class="card"><h3>Widgets</h3><p>Clean home screen widgets that show the metric you choose.</p></div>
-</section>
+<section class="hero"><img src="assets/logo.png" alt="Pulse logo"><h1>Pulse</h1><p class="tag">Your steps, distance, calories and routes in one calm place.</p><a class="btn" id="download" href="https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.3/pulse-health-v1.2.3.apk">Download for Android</a><div class="version" id="version">Version 1.2.3</div>
+<div class="heroShots"><figure><img src="assets/screens/today.jpg" alt="Pulse Today screen"></figure><figure><img src="assets/screens/track-live.jpg" alt="Pulse live speed screen"></figure><figure><img src="assets/screens/trends.jpg" alt="Pulse Trends screen"></figure></div></section>
+<section class="feature"><div class="copy"><div class="eyebrow">Today</div><h2>Your day at a glance</h2><p>Steps, distance and calories sit in one calm view, with the circle and pill keeping your chosen metric close.</p></div><figure><img loading="lazy" src="assets/screens/today.jpg" alt="Pulse Today screen"></figure></section>
+<section class="feature reverse"><div class="copy"><div class="eyebrow">Wellness</div><h2>More than a step count</h2><p>Daily activity, water and workouts this week stay together, and you can arrange the cards your way.</p></div><figure><img loading="lazy" src="assets/screens/wellness.jpg" alt="Pulse Wellness cards"></figure></section>
+<section class="feature"><div class="copy"><div class="eyebrow">Track</div><h2>GPS status you can trust</h2><p>See signal strength, accuracy, satellites and last fix before you start, so searching never feels like guessing.</p></div><figure><img loading="lazy" src="assets/screens/track-gps.jpg" alt="Pulse Track GPS status"></figure></section>
+<section class="feature reverse"><div class="copy"><div class="eyebrow">Live speed</div><h2>Speed that stays smooth</h2><p>Live speed, pace, average and max update during your session, with pause and hold to stop controls within easy reach.</p></div><figure><img loading="lazy" src="assets/screens/track-live.jpg" alt="Pulse live speed"></figure></section>
+<section class="feature"><div class="copy"><div class="eyebrow">Active session</div><h2>Pause or finish safely</h2><p>Pause stays yellow, stop stays red, and finishing needs a five second hold so a session is not cut by mistake.</p></div><figure><img loading="lazy" src="assets/screens/track-active.jpg" alt="Pulse active Track session"></figure></section>
+<section class="feature reverse dark"><div class="copy"><div class="eyebrow">Dark mode</div><h2>Clear after dark</h2><p>The same GPS and route details stay readable at night, including a clear searching state while Pulse finds a fix.</p></div><figure><img loading="lazy" src="assets/screens/track-dark.jpg" alt="Pulse dark Track screen"></figure></section>
+<section class="feature"><div class="copy"><div class="eyebrow">Trends</div><h2>Patterns you can tap</h2><p>Daily bars show goal, average, best day and today. Tap any bar to see the exact value.</p></div><figure><img loading="lazy" src="assets/screens/trends.jpg" alt="Pulse Trends chart"></figure></section>
+<section class="feature reverse"><div class="copy"><div class="eyebrow">Weekly report</div><h2>Your week in one card</h2><p>Steps, distance, calories, daily average and best day are compared with the previous week.</p></div><figure><img loading="lazy" src="assets/screens/weekly.jpg" alt="Pulse weekly report"></figure></section>
+<section class="feature"><div class="copy"><div class="eyebrow">Goals</div><h2>Goals with gentle progress</h2><p>Set steps, distance, calories and water goals, then watch each one fill through the day.</p></div><figure><img loading="lazy" src="assets/screens/goals.jpg" alt="Pulse Goals screen"></figure></section>
+<section class="feature reverse"><div class="copy"><div class="eyebrow">Badges</div><h2>Small wins worth keeping</h2><p>First goal, step milestones, streaks and distance clubs turn steady days into visible progress.</p></div><figure><img loading="lazy" src="assets/screens/badges.jpg" alt="Pulse badges"></figure></section>
+<section class="feature"><div class="copy"><div class="eyebrow">Settings</div><h2>Organised by category</h2><p>Appearance, circle and pill, widgets, health data, notifications, tracking and backup each have a clean home.</p></div><figure><img loading="lazy" src="assets/screens/settings.jpg" alt="Pulse Settings categories"></figure></section>
+<section class="feature reverse"><div class="copy"><div class="eyebrow">Backup and updates</div><h2>Your history can travel</h2><p>Optional Google Drive backup protects your Pulse history, and updates are checked from inside the app.</p></div><figure><img loading="lazy" src="assets/screens/settings-more.jpg" alt="Pulse backup and update settings"></figure></section>
+
+<h2 class="sectionTitle">Every screen, real app</h2><p class="sectionText">These are real Pulse screens from the app, shown without the phone status bar or navigation.</p>
+<section class="gallery" aria-label="Pulse screenshot gallery"><figure><img loading="lazy" src="assets/screens/today.jpg" alt="Pulse Today screen"><figcaption>Today</figcaption></figure><figure><img loading="lazy" src="assets/screens/wellness.jpg" alt="Pulse Wellness cards"><figcaption>Wellness</figcaption></figure><figure><img loading="lazy" src="assets/screens/track-gps.jpg" alt="Pulse Track GPS status"><figcaption>Track</figcaption></figure><figure><img loading="lazy" src="assets/screens/track-live.jpg" alt="Pulse live speed"><figcaption>Live speed</figcaption></figure><figure><img loading="lazy" src="assets/screens/track-active.jpg" alt="Pulse active Track session"><figcaption>Active session</figcaption></figure><figure><img loading="lazy" src="assets/screens/track-dark.jpg" alt="Pulse dark Track screen"><figcaption>Dark mode</figcaption></figure><figure><img loading="lazy" src="assets/screens/trends.jpg" alt="Pulse Trends chart"><figcaption>Trends</figcaption></figure><figure><img loading="lazy" src="assets/screens/weekly.jpg" alt="Pulse weekly report"><figcaption>Weekly report</figcaption></figure><figure><img loading="lazy" src="assets/screens/goals.jpg" alt="Pulse Goals screen"><figcaption>Goals</figcaption></figure><figure><img loading="lazy" src="assets/screens/badges.jpg" alt="Pulse badges"><figcaption>Badges</figcaption></figure><figure><img loading="lazy" src="assets/screens/settings.jpg" alt="Pulse Settings categories"><figcaption>Settings</figcaption></figure><figure><img loading="lazy" src="assets/screens/settings-more.jpg" alt="Pulse backup and update settings"><figcaption>Backup and updates</figcaption></figure></section>
 <section class="log"><h3>What is new</h3><ul id="changes"><li>Google Drive backup and restore</li><li>GPS signal status on Track</li><li>Smoother speed and health data reading</li></ul></section>
-<footer>Developed by Arifur Rahaman<br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
-</div>
-<script>
-fetch("https://raw.githubusercontent.com/I-am-Nibir/pulse-health-releases/main/latest.json",{cache:"no-store"})
-.then(r=>r.json()).then(d=>{
- if(d.version)document.getElementById("version").textContent="Version "+d.version;
- if(d.android&&d.android.url)document.getElementById("download").href=d.android.url;
- if(Array.isArray(d.changes)&&d.changes.length){
-  const ul=document.getElementById("changes");ul.innerHTML="";
-  d.changes.slice(0,3).forEach(c=>{const li=document.createElement("li");li.textContent=String(c).replace(/^[^:]+:\s*/,"");ul.appendChild(li);});
- }
-}).catch(()=>{});
-</script>
-</body>
-</html>
+<footer>Developed by Arifur Rahaman<br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer></div>
+<script>fetch("https://raw.githubusercontent.com/I-am-Nibir/pulse-health-releases/main/latest.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{if(d.version)document.getElementById("version").textContent="Version "+d.version;if(d.android&&d.android.url)document.getElementById("download").href=d.android.url;if(Array.isArray(d.changes)&&d.changes.length){const ul=document.getElementById("changes");ul.innerHTML="";d.changes.slice(0,3).forEach(c=>{const li=document.createElement("li");li.textContent=String(c).replace(/^[^:]+:\s*/,"");ul.appendChild(li)})}}).catch(()=>{});</script>
+</body></html>
