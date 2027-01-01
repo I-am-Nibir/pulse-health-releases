@@ -1,0 +1,31 @@
+name: Extract website docs
+on:
+  push:
+    paths:
+      - pulse-website-docs.zip
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace docs from zip
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/extract
+          mkdir -p /tmp/extract
+          unzip -o pulse-website-docs.zip -d /tmp/extract
+          test -f /tmp/extract/docs/index.html
+          test -f /tmp/extract/docs/privacy.html
+          test -f /tmp/extract/docs/terms.html
+          rm -rf docs
+          cp -a /tmp/extract/docs docs
+          rm -f pulse-website-docs.zip .github/workflows/extract-docs.yml
+          find docs -type f | sort
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs pulse-website-docs.zip .github/workflows/extract-docs.yml
+          git status --short
+          git diff --cached --quiet || git commit -m "Update Pulse website docs"
+          git push
