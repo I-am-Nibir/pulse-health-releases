@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse Privacy Policy</title><link rel="icon" href="assets/logo.png">
+<style>body{margin:0;font-family:Inter,system-ui,sans-serif;color:#10231b;background:#f4fbf7}.wrap{max-width:860px;margin:auto;padding:36px 22px 64px;line-height:1.75}h1{font-size:42px;line-height:1.15}h2{margin-top:38px;line-height:1.3}p,li{color:#43564d}li{margin:7px 0}a{color:#079b62;font-weight:700}.brand{display:flex;gap:12px;align-items:center;font-weight:800;font-size:22px}.brand img{width:44px;height:44px;border-radius:12px}</style></head>
+<body><div class="wrap">
+<div class="brand"><img src="assets/logo.png" alt="Pulse logo">Pulse</div>
+<h1>Privacy Policy</h1>
+<p>Last updated: 1 January 2027</p>
+<p>This Privacy Policy explains how Pulse handles information when you use the Pulse Android app. Pulse is developed by Arifur Rahaman. The policy describes the data Pulse can read, the data Pulse creates, where that data is stored, when network services are used, and the choices available to you.</p>
+<p>Pulse is designed as a personal health and activity app. It does not operate a developer server for your health records. The developer does not receive a copy of your health history, routes, photos, settings, or Google Drive backup through Pulse.</p>
+<h2>Summary</h2>
+<ul>
+<li>Health and activity data stays on your phone unless you choose Google Drive backup or use a feature that needs a network service.</li>
+</ul>
+<ul>
+<li>Pulse reads Health Connect data only with the permissions you grant.</li>
+</ul>
+<ul>
+<li>Pulse can use the phone step sensor when Health Connect has no usable step data.</li>
+</ul>
+<ul>
+<li>Location is used when you open Track or start a tracked activity. A route is saved only as part of a session you choose to keep.</li>
+</ul>
+<ul>
+<li>Google sign in and Google Drive backup are optional. Backup goes to the private app folder in your own Google Drive.</li>
+</ul>
+<ul>
+<li>Map pictures are requested from OpenStreetMap when a map is shown. Update information and update files are requested from GitHub.</li>
+</ul>
+<ul>
+<li>Pulse does not sell personal data. Pulse does not use health or location data for advertising.</li>
+</ul>
+<ul>
+<li>You can change permissions, turn optional features off, clear local app data, remove the app, and delete a Drive backup through your Google account.</li>
+</ul>
+<h2>Information Pulse can read from Health Connect</h2>
+<p>Health Connect is a health data store on Android. Other apps and devices may write records there. With your permission, Pulse can read records that are available on your phone. The exact records depend on your phone, your other health apps, your watch or other devices, and the permissions you grant.</p>
+<p>Core activity records can include:</p>
+<ul>
+<li>Steps</li>
+</ul>
+<ul>
+<li>Distance</li>
+</ul>
+<ul>
+<li>Active calories</li>
+</ul>
+<ul>
+<li>Total calories</li>
+</ul>
+<p>Optional records can include:</p>
+<ul>
+<li>Exercise sessions and exercise duration</li>
+</ul>
+<ul>
+<li>Heart rate and resting heart rate</li>
+</ul>
+<ul>
+<li>Sleep sessions</li>
+</ul>
+<ul>
+<li>Weight, height, and body fat</li>
+</ul>
+<ul>
+<li>Blood pressure</li>
+</ul>
+<ul>
+<li>Blood oxygen</li>
+</ul>
+<ul>
+<li>Respiratory rate</li>
+</ul>
+<ul>
+<li>Floors climbed and elevation gained</li>
+</ul>
+<ul>
+<li>Speed and power records</li>
+</ul>
+<ul>
+<li>Hydration and nutrition records</li>
+</ul>
+<p>Pulse uses these records to show daily totals, hourly and daily history, trends, goals, wellness cards, Energy score estimates, badges, reports, widgets, and health diagnostics. Some values are calculated or estimated by Pulse from the records it reads. For example, Energy score is an estimate based on activity progress and sleep when sleep data is available. It is not a medical measurement.</p>
+<p>Pulse reads only the categories covered by permissions you grant. If you grant some permissions and refuse others, Pulse continues with the data it is allowed to read and leaves unavailable sections empty or hidden. A separate Health Connect permission can allow background reading so widgets can refresh while Pulse is closed. If that permission is not granted, widgets may show the last values Pulse was able to read.</p>
+<p>Pulse does not write daily activity totals back to Health Connect. If you turn on the optional setting named Save sessions to Health Connect and grant the related write permission, Pulse can write a finished tracked exercise session to Health Connect. That record can include the activity type, start time, end time, time zone offset, and a session title. You can turn the setting off and withdraw the write permission through Health Connect settings.</p>
+<h2>Phone step sensor and activity recognition</h2>
+<p>Some phones do not provide complete step data through Health Connect. To avoid showing zero by mistake, Pulse can use the phone step counter or step detector as a fallback when Health Connect has no usable step data. Android may require the physical activity permission for this access.</p>
+<p>Sensor data is used to estimate steps for the current day. Pulse can also estimate distance and active calories from those steps when Health Connect does not provide them. Pulse labels sensor based values as estimates where the interface provides a source label. Sensor steps are not added on top of Health Connect steps, because that could count the same walking twice.</p>
+<p>Pulse stores the sensor baseline and daily sensor result on the phone so the count can continue after the app closes or the phone restarts. The sensor cannot recover a complete history from before Pulse first received permission and observed the sensor.</p>
+<h2>Location, GPS, routes, and tracked sessions</h2>
+<p>Pulse uses location for Track features. When the Track tab is visible, Pulse can request location so it can show whether GPS is searching, the signal quality, accuracy, provider, satellite information when Android provides it, and your current position on the map. When you leave Track, the preview request stops unless a tracked session is running.</p>
+<p>When you start Walking, Running, Cycling, or Travel tracking, Pulse can record:</p>
+<ul>
+<li>Route points with latitude and longitude</li>
+</ul>
+<ul>
+<li>Time for each point or segment</li>
+</ul>
+<ul>
+<li>Speed, pace, distance, duration, average speed, and maximum speed</li>
+</ul>
+<ul>
+<li>Pauses and resumed segments</li>
+</ul>
+<ul>
+<li>Activity mode and any mode change you accept</li>
+</ul>
+<ul>
+<li>Arrival point if you set one</li>
+</ul>
+<ul>
+<li>Session summary values such as estimated calories</li>
+</ul>
+<ul>
+<li>Photo pin location and time when you add a photo pin</li>
+</ul>
+<p>Tracking uses a foreground service and a visible notification while a session is active. This is required by Android so you can see that location tracking is running. Pulse requests precise location for route and speed quality. It does not request background location permission for general use. If you refuse precise location, GPS features may be unavailable or less accurate.</p>
+<p>A saved route can reveal places you visited and the times you were there. Treat route history as sensitive information. Pulse stores saved sessions in app private storage on the phone. Routes are not sent to the developer. A route is included in Google Drive backup only if you use backup. A route may be shown in a share image only if you choose to share that session or card through another app.</p>
+<h2>Photo pins and photos</h2>
+<p>You can add a photo pin to a tracked session by taking a photo or choosing one from your phone through the system picker. Pulse stores the selected image copy in app private storage and links it with the session, its location, and its time.</p>
+<p>Pulse does not upload photo pins to a developer server. Photo pins are included in Google Drive backup if you use backup, because restore needs the images as well as the session record. If you share a session or image through another app, the receiving app and service handle that copy under their own terms and privacy policy.</p>
+<h2>Water, goals, settings, cards, notifications, and widgets</h2>
+<p>Pulse stores information you enter and choices you make, including:</p>
+<ul>
+<li>Water intake entries and your water goal</li>
+</ul>
+<ul>
+<li>Step, distance, calorie, and other goals</li>
+</ul>
+<ul>
+<li>Theme, accent colour, circle size, circle metric, animation, and haptic choices</li>
+</ul>
+<ul>
+<li>Wellness card order and hidden card choices</li>
+</ul>
+<ul>
+<li>Notification choices for move reminders, updates, badges, and goals</li>
+</ul>
+<ul>
+<li>Widget metric choices, widget refresh mode, and the latest values shown by widgets</li>
+</ul>
+<ul>
+<li>Badge progress, streaks, reports, and similar local calculations</li>
+</ul>
+<ul>
+<li>Backup preferences, auto backup choice, last backup time, and the Google account email shown for backup status</li>
+</ul>
+<ul>
+<li>Update check state and downloaded update files until cleanup removes files that are no longer needed</li>
+</ul>
+<p>Widgets can show activity values on the home screen. Anyone who can see or unlock the phone may be able to see widget values. Widget refresh can happen when the app opens, when the phone unlocks, on a schedule you choose, and through Android widget update mechanisms. The every minute refresh mode can require exact alarm permission. More frequent refresh can use more battery.</p>
+<p>Notifications are generated on the phone. Move reminders, goal messages, badge messages, update messages, and the active tracking notification do not require a developer server. You can control optional notification categories in Pulse and control all Pulse notifications in Android settings. Android still requires a visible notification while location tracking runs as a foreground service.</p>
+<h2>Google sign in and Google Drive backup</h2>
+<p>Google sign in is optional. Pulse uses it only for backup and restore through your own Google Drive. Pulse requests access to the private Drive app folder through the scope named drive.appdata. This scope is intended for files created by Pulse in its hidden app folder. Pulse does not request access to read your general Drive files, email, contacts, calendar, or photos.</p>
+<p>If you choose Back up now or turn on auto backup, Pulse creates or updates a backup file in that private app folder. The backup can include:</p>
+<ul>
+<li>Daily and hourly health history read or restored by Pulse</li>
+</ul>
+<ul>
+<li>Available health extras such as sleep, heart rate, weight, and related values</li>
+</ul>
+<ul>
+<li>Tracked sessions, routes, arrival points, and photo pin records</li>
+</ul>
+<ul>
+<li>Photo pin image data</li>
+</ul>
+<ul>
+<li>Water log and goals</li>
+</ul>
+<ul>
+<li>App settings, card order, notification choices, theme, and widget refresh choice</li>
+</ul>
+<ul>
+<li>Restored history markers and timestamps needed to merge data without double counting</li>
+</ul>
+<p>Restore downloads the Pulse backup from your Drive app folder and merges it into Pulse on the phone. Restored health history is stored locally and marked as restored where Pulse shows that status. Live Health Connect data remains in charge when it has newer values. Restore does not write restored daily totals back to Health Connect.</p>
+<p>Your Google account, Google sign in, and Google Drive are provided by Google. Google handles account authentication and Drive storage under Google terms and privacy policy. The developer does not receive your Google password and does not receive a copy of the backup file through Pulse.</p>
+<p>Signing out of Google in Pulse stops Pulse from using that signed in account for backup actions. Signing out does not delete a backup that already exists in Drive. Turning auto backup off stops future automatic backups. It also does not delete an existing backup.</p>
+<h2>Map tiles and OpenStreetMap</h2>
+<p>Pulse shows maps with map tiles from OpenStreetMap. When a map area is displayed and a needed tile is not already cached, Pulse requests that tile over the internet. The tile request can reveal the map area being viewed through the tile coordinates, together with ordinary network information such as your IP address and request time. The request does not include your name, health records, saved route file, or photo pins.</p>
+<p>Viewed tiles can be cached in app private storage so areas you have opened can load again with less network use. Clearing Pulse app data or removing Pulse removes the local tile cache. OpenStreetMap and its tile service handle tile requests under their own policies.</p>
+<h2>App updates through GitHub</h2>
+<p>Pulse can check GitHub for update information. The check requests a small update file from the Pulse release repository. If an update is available and you choose to download it, Pulse downloads the update package from GitHub and checks its integrity before asking Android to install it.</p>
+<p>GitHub receives ordinary network information needed to serve the file, such as your IP address, request time, and the file requested. Pulse does not send health records, routes, photos, or settings to GitHub for an update check. Downloaded update files are stored in app private storage and old update files are cleaned up by Pulse when they are no longer needed.</p>
+<p>Android may ask you to allow Pulse to install updates. You can refuse or withdraw that permission in Android settings. Refusing it does not remove the version already installed.</p>
+<h2>Sharing</h2>
+<p>Pulse includes share features for items such as a daily activity card or a tracked session summary. Sharing happens only when you choose a share action and select a destination through Android. The shared image or text can contain the activity values, route map, or other details shown in the preview or selected item.</p>
+<p>Once you send shared content to another app, person, website, or service, Pulse cannot control copies held by that destination. Review shared content before sending it, especially route maps and photo pins.</p>
+<h2>How Pulse uses information</h2>
+<p>Pulse uses information only to provide and improve the features you use, including:</p>
+<ul>
+<li>Showing activity, health, trends, goals, and wellness information</li>
+</ul>
+<ul>
+<li>Estimating Energy score and other clearly presented estimates</li>
+</ul>
+<ul>
+<li>Recording and reviewing tracked sessions</li>
+</ul>
+<ul>
+<li>Showing GPS quality, speed, pace, route, heatmap, and arrival features</li>
+</ul>
+<ul>
+<li>Operating widgets, reminders, badges, and notifications</li>
+</ul>
+<ul>
+<li>Saving your settings and local history</li>
+</ul>
+<ul>
+<li>Backing up and restoring your Pulse data when you choose Google Drive backup</li>
+</ul>
+<ul>
+<li>Checking for and installing app updates when you allow update checks or downloads</li>
+</ul>
+<ul>
+<li>Showing maps and caching viewed map tiles</li>
+</ul>
+<ul>
+<li>Diagnosing missing data through the health diagnostics screen</li>
+</ul>
+<p>Pulse does not use health or location data for advertising. Pulse does not sell personal data. Pulse does not build an advertising profile from your health records.</p>
+<h2>Sharing and disclosure</h2>
+<p>The developer does not receive your Pulse health records, routes, photos, or Drive backup through the app. Pulse does not share that information with data brokers or advertising networks.</p>
+<p>Information can leave the phone only through routes described in this policy:</p>
+<ul>
+<li>To your own Google Drive app folder when you use backup</li>
+</ul>
+<ul>
+<li>To OpenStreetMap tile servers when map tiles are requested</li>
+</ul>
+<ul>
+<li>To GitHub when update information or an update package is requested</li>
+</ul>
+<ul>
+<li>To Health Connect on the phone when you enable saving a tracked exercise session there</li>
+</ul>
+<ul>
+<li>To a destination you choose when you use Android sharing</li>
+</ul>
+<ul>
+<li>Through Android system services that you or the phone use for permissions, notifications, widgets, location, sensors, backup of the device, or app installation</li>
+</ul>
+<p>If you contact the developer by email, the developer receives the email address, message, and any attachments you choose to send. Do not send health exports, route files, passwords, one time codes, or other sensitive material unless you have decided that it is necessary for support.</p>
+<h2>Storage and security</h2>
+<p>Pulse stores local records in app private storage on Android. Android separates app private storage from other apps under normal operating system protections. Pulse uses encrypted network connections for Google Drive, GitHub, and map tile requests where those services provide them.</p>
+<p>No storage or transmission method can be guaranteed to be completely secure. Protect your phone with a strong screen lock. Keep Android and Pulse updated. Review app permissions. Be careful with route sharing and with anyone who has physical access to an unlocked phone.</p>
+<p>The Drive backup is protected by your Google account and Google Drive controls. Use a strong Google account password and two step verification. Pulse does not add a separate backup password. Anyone who can access your Google account and authorize Pulse restore may be able to restore the backup.</p>
+<h2>Retention and deletion</h2>
+<p>Pulse keeps local health history, sessions, routes, photo pins, settings, water entries, widget state, restored history, and cached tiles until you delete the relevant item where Pulse provides deletion, clear Pulse app data, or remove Pulse. Some temporary files, update files, and caches are removed sooner during normal cleanup.</p>
+<p>Removing Pulse removes data stored in Pulse app private storage on that phone under normal Android behaviour. Removing Pulse does not delete records held by Health Connect, Google Fit, another health app, a watch service, or your Google Drive backup. Those records remain under the controls of the service or app that holds them.</p>
+<p>To delete local Pulse data without removing the app, use Android app settings to clear Pulse storage. Clearing storage can remove sessions, routes, photo pins, settings, restored history, water entries, and local preferences. It does not delete a Drive backup.</p>
+<p>To delete the Drive backup, use your Google account controls for Drive app data. In Google Drive settings, open the app management area, find Pulse, and delete its hidden app data or disconnect the app as Google presents those options. You can also review and remove Pulse access from your Google account third party access settings. After deletion, Pulse cannot restore that backup.</p>
+<p>If you restore a backup and later clear local Pulse data, the Drive backup still exists until you delete it from Google. If you delete the Drive backup and later restore is attempted, Pulse will report that no backup was found.</p>
+<h2>Your choices and controls</h2>
+<p>You can control Pulse through app settings and Android settings:</p>
+<ul>
+<li>Grant or withdraw Health Connect read permissions by category</li>
+</ul>
+<ul>
+<li>Grant or withdraw the optional Health Connect exercise write permission</li>
+</ul>
+<ul>
+<li>Grant or withdraw precise or approximate location permission</li>
+</ul>
+<ul>
+<li>Grant or withdraw physical activity permission for the step sensor fallback</li>
+</ul>
+<ul>
+<li>Control notifications by category in Pulse or for the whole app in Android</li>
+</ul>
+<ul>
+<li>Choose widget metrics and widget refresh frequency</li>
+</ul>
+<ul>
+<li>Turn move reminders, tile insights, auto backup, and Save sessions to Health Connect on or off where those settings are provided</li>
+</ul>
+<ul>
+<li>Sign in to or sign out of Google backup</li>
+</ul>
+<ul>
+<li>Clear local storage or remove Pulse</li>
+</ul>
+<ul>
+<li>Delete Drive app data and remove Google account access for Pulse</li>
+</ul>
+<p>Some features will not work, or will work with estimates or older values, if a needed permission is refused. Pulse should explain missing permission or missing data where the relevant feature is used.</p>
+<h2>Children</h2>
+<p>Pulse is not directed to children. The developer does not knowingly collect personal information from children through a developer server. If a parent or guardian believes a child has sent personal information to the developer by email, they can contact the developer to request deletion of that message where deletion is possible.</p>
+<p>Health, location, and route information can be especially sensitive for children and teenagers. A parent or guardian should review phone permissions, sharing choices, widgets, and backup settings before allowing use on a device used by a minor.</p>
+<h2>International processing</h2>
+<p>Pulse local data remains on the phone unless a feature described in this policy sends a request or backup. Google, GitHub, and OpenStreetMap services may process network requests or backup data in countries other than your country. Those providers handle that processing under their own terms and privacy policies.</p>
+<h2>Changes to this policy</h2>
+<p>This policy can change when Pulse features, permissions, network services, or legal requirements change. The updated policy will show a new last updated date. Material changes should be reflected in the app update notes, the Pulse website, or another clear notice where practical.</p>
+<p>Continued use of Pulse after an updated policy is published means the updated policy applies to future use. If you do not agree with a change, you can stop using the affected feature, withdraw permissions, delete local data, delete any Drive backup, or remove Pulse.</p>
+<h2>Contact</h2>
+<p>Questions, privacy requests, or correction requests can be sent to Arifur Rahaman at <a href="mailto:signin.nibir@gmail.com">signin.nibir@gmail.com</a>.</p>
+<p>Please include the Pulse version, phone model, Android version, and a clear description of the question. Do not include your password, one time code, full health export, or private route file unless the developer asks for a specific item and you agree to send it.</p>
+<p><a href="index.html">Back to Pulse</a></p>
+</div></body></html>
