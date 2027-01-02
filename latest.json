@@ -1,16 +1,16 @@
 {
-  "version": "1.2.4",
-  "versionCode": 21,
-  "notes": "Health data reading is more reliable on more phones.",
-  "changes": [
-    "Bug fixes: health data reading no longer blocks the app",
-    "Bug fixes: partial Health Connect results now fall back safely",
-    "Improvements: clearer health data diagnostics"
-  ],
-  "android": {
-    "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.4/pulse-health-v1.2.4.apk",
-    "sha256": "6a21982d0e90f9846bf1c3cd69f3fa9eabaf415344535466145d22350b84112e",
-    "sizeBytes": 72030948,
-    "versionCode": 21
-  }
+    "android": {
+        "sha256": "32837af6ee6389f1e4a46eed279172e1b5e71a55778477dfa71f12b15c00bf82",
+        "sizeBytes": 73036035,
+        "url": "https://github.com/I-am-Nibir/pulse-health-releases/releases/download/v1.2.8/pulse-health-v1.2.8.apk",
+        "versionCode": 25
+    },
+    "changes": [
+        "Bug fixes: GPS distance in every tracking mode",
+        "Bug fixes: smoother live speed with consistent maximum",
+        "Improvements: calmer errors and safer backup"
+    ],
+    "notes": "GPS tracking and live speed are more accurate and consistent.",
+    "version": "1.2.8",
+    "versionCode": 25
 }
